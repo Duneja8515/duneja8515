@@ -91,7 +91,7 @@ Success in software engineering isn't just about writing code—it's about under
 
 ## 📬 Get in Touch
 
-📧 [bhavyduneja@gmail.com](mailto:bhavyduneja@gmail.com)  
+📧 [duneja8515@oak-group.org](mailto:duneja8515@oak-group.org)  
 🌐 <a href="https://www.linkedin.com/in/bhavy-duneja" target="_blank">linkedin.com/in/bhavy-duneja</a>
 
 [⬆️ Back to Top](#-language--言語)
@@ -119,9 +119,9 @@ Success in software engineering isn't just about writing code—it's about under
 | **現住所** | 日本・大阪 🇯🇵 |
 | **学歴** | Maharaja Agrasen Institute of Technology – 情報工学学士 |
 | **言語** | 英語、日本語（JLPT N3）、ヒンディー語 |
-| **メール** | [bhavyduneja@gmail.com](mailto:bhavyduneja@gmail.com) |
+| **メール** | [duneja8515@oak-group.org](mailto:duneja8515@oak-group.org) |
 | **LinkedIn** | <a href="https://www.linkedin.com/in/bhavy-duneja" target="_blank">linkedin.com/in/bhavy-duneja</a> |
-| **電話番号** | +81 7083172647 / +91 9953407142 |
+| **電話番号** | +81 7083172647 |
 
 ---
 
@@ -187,7 +187,7 @@ Success in software engineering isn't just about writing code—it's about under
 
 ## 📬 連絡先
 
-📧 [bhavyduneja@gmail.com](mailto:bhavyduneja@gmail.com)  
+📧[duneja8515@oak-group.org](mailto:duneja8515@oak-group.org)  
 🌐 <a href="https://www.linkedin.com/in/bhavy-duneja" target="_blank">linkedin.com/in/bhavy-duneja</a>
 
 [⬆️ トップへ戻る](#-language--言語)
