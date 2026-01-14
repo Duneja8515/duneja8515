@@ -24,9 +24,9 @@ Focused on creating technology that balances **logic, aesthetics, and impact.**
 | **Current Location** | Osaka, Japan 🇯🇵 |
 | **Education** | B.Tech (Information Technology & Engineering) – Maharaja Agrasen Institute of Technology |
 | **Languages** | English, Japanese (JLPT N3), Hindi |
-| **Email** | [bhavyduneja@gmail.com](mailto:bhavyduneja@gmail.com) |
+| **Email** | [duneja8515@oak-group.org](mailto:duneja8515@oak-group.org) |
 | **LinkedIn** | <a href="https://www.linkedin.com/in/bhavy-duneja" target="_blank">linkedin.com/in/bhavy-duneja</a> |
-| **Phone** | +81 7083172647 / +91 9953407142 |
+| **Phone** | +81 7083172647  |
 
 ---
 
